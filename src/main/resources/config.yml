@@ -1,0 +1,17 @@
+# CustomCropsLimit Plugin Configuration
+
+# 청크당 pot 최대 개수 설정
+pot-limit:
+  # 활성화 여부
+  enabled: true
+  
+  # 청크당 최대 pot 개수 (음수 = 무제한)
+  # 예: 10 설정 시 한 청크에 최대 10개의 pot만 놓을 수 있음
+  max-pots-per-chunk: 10
+  
+  # 제한 초과 시 메시지
+  # {max-pots}는 최대 개수로 자동 치환됩니다.
+  limit-exceeded-message: "&c청크에 pot의 최대 개수(&e{max-pots}&c)에 도달했습니다!"
+
+# 디버그 모드
+debug: false

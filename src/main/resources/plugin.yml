@@ -1,0 +1,27 @@
+name: CustomCropsLimit
+version: 1.0.0
+description: Limits the number of pots per chunk in CustomCrops
+author: Your Name
+main: com.example.customcropslimit.CustomCropsLimitPlugin
+depend:
+  - CustomCrops
+api-version: 1.21
+website: https://github.com/yourusername
+
+commands:
+  potlimit:
+    description: Pot 제한 관련 명령어
+    usage: /potlimit [set|get|enable|disable|reload|status] [값]
+    aliases: [pl]
+    permission: customcropslimit.command
+    permission-message: "이 명령어를 실행할 권한이 없습니다."
+
+permissions:
+  customcropslimit.command:
+    description: potlimit 명령어를 실행할 권한
+    default: op
+  customcropslimit.admin:
+    description: 모든 CustomCropsLimit 기능에 접근할 권한
+    default: op
+    children:
+      - customcropslimit.command
