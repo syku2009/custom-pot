@@ -28,7 +28,7 @@ CustomCrops 플러그인과 연동하여 청크당 pot 개수를 제한하는 Pa
 1. **JAR 파일 다운로드 또는 빌드**
    ```bash
    # 빌드 방법
-   git clone https://github.com/yourusername/CustomCropsLimit.git
+   git clone https://github.com/syku2009/custom-pot
    cd CustomCropsLimit
    mvn clean package
    ```
@@ -230,7 +230,7 @@ target/customcrops-limit-1.0.0.jar
 
 ---
 
-**작성자**: Your Name  
+**작성자**: lililjli
 **마지막 업데이트**: 2026-03-20  
 **버전**: 1.0.0  
 **호환 버전**: Minecraft 1.21.x  
