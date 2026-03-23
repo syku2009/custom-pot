@@ -231,6 +231,7 @@ target/customcrops-limit-1.0.0.jar
 ---
 
 **작성자**: lililjli
+
 **마지막 업데이트**: 2026-03-20  
 **버전**: 1.0.0  
 **호환 버전**: Minecraft 1.21.x  
